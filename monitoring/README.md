@@ -12,7 +12,7 @@ has few targets that monitor various internal and external resources:
 The infrastructure runs mostly on the DigitalOcean and RedSwitches. Check the following
 diagram for the graphical representation of the metrics collection:
 
-![Monitoring infrastructure](../img/monitoring-infra.jpg)
+<img src="../img/monitoring-infra.jpg" alt="monitoring-infra" width="70%"/>
 
 This folder contains the Grafana dashboards for monitoring the infra.
 
